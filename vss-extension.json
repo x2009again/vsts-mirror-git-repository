@@ -2,8 +2,9 @@
   "manifestVersion": 1,
   "id": "mirror-git-repository",
   "name": "Git Mirror Repository (Node 24)",
-  "version": "1.1.16",
+  "version": "1.1.17",
   "publisher": "x2009again",
+  "public": true,
   "tags": ["git", "clone", "push", "mirror", "--mirror", "repo", "repository"],
   "targets": [{
     "id": "Microsoft.VisualStudio.Services"
