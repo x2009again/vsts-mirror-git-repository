@@ -12,14 +12,14 @@ To build and/or work on this project:
 
 Clone the repo, change into the directory where you cloned the directory, and then run the developer setup script
 ```sh     
-git clone https://github.com/swellaby/vsts-mirror-git-repository.git
+git clone https://github.com/x2009again/vsts-mirror-git-repository.git
 cd vsts-mirror-git-repository 
 npm i
 npm run test-dev
 ```
 
 ### Submitting changes
-Swellaby members should create a branch within the repository, make changes there, and then submit a PR. 
+Repository maintainers should create a branch within the repository, make changes there, and then submit a PR.
 
 Outside contributors should fork the repository, make changes in the fork, and then submit a PR.
 
@@ -55,10 +55,10 @@ npm run lint
 
  [Back to Top][top]
 
-[create-issue-url]: https://github.com/swellaby/vsts-mirror-git-repository/issues/new
-[create-bug-url]: https://github.com/swellaby/vsts-mirror-git-repository/issues/new?template=BUG_TEMPLATE.md&labels=bug,unreviewed&title=Bug:%20
-[create-question-url]: https://github.com/swellaby/vsts-mirror-git-repository/issues/new?template=QUESTION_TEMPLATE.md&labels=question,unreviewed&title=Q:%20
-[create-enhancement-url]: https://github.com/swellaby/vsts-mirror-git-repository/issues/new?template=ENHANCEMENT_TEMPLATE.md&labels=enhancement,unreviewed
+[create-issue-url]: https://github.com/x2009again/vsts-mirror-git-repository/issues/new
+[create-bug-url]: https://github.com/x2009again/vsts-mirror-git-repository/issues/new?template=01_BUG_TEMPLATE.md&labels=bug&title=Bug:%20
+[create-question-url]: https://github.com/x2009again/vsts-mirror-git-repository/issues/new?template=03_QUESTION_TEMPLATE.md&labels=question&title=Question:%20
+[create-enhancement-url]: https://github.com/x2009again/vsts-mirror-git-repository/issues/new?template=02_FEATURE_REQUEST_TEMPLATE.md&labels=enhancement&title=Feature:%20
 [nodejs-url]:https://nodejs.org/en/download/
 [vscode-url]: https://code.visualstudio.com/
 [tslint-url]: https://palantir.github.io/tslint/
